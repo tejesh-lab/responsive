@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>my responsive website</title>
+    <!-- to set icon for  website -->
+    <link rel="icon" type="images/x-icon" href="images/logo.png" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Responsive Website</div>
+            <ul id="navlist">
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact</li>
+            </ul>
+            <div class="menu" onclick="menuClick()">&#9776;</div>
+        </nav>
+    </header>
+    <section>Section</section>
+    <footer>copyright @ 2025. All right are reserved.</footer>
+</body>
+<script>
+    function menuClick(){
+        document.getElementById("navlist").classList.toggle("active");
+    }
+</script>
+</html>
